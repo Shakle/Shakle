@@ -1,4 +1,7 @@
-<img src="./assets/header.svg" width="100%" alt="Shakle — Mobile, full-stack and AI systems">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/header.png">
+  <img src="./assets/header.webp" width="100%" alt="Shakle — Mobile, full-stack and AI systems">
+</picture>
 
 I’m **Dmitry**, a senior software engineer. I started in QA automation, moved into product management and have been building Flutter apps since 2018.
 
@@ -17,6 +20,14 @@ I built Atlas to show how changes to **29 shared modules** affect warehouse work
 ### Parcat · My own product
 
 I built a parking and vehicle maintenance app for phones and watches, from the Flutter UI and native watch apps to the Firebase backend. Swift and Kotlin detect parking even when Flutter isn’t running. Drivers can scan a service invoice to draft a record. If the connection drops after payment, a retry retrieves the saved result without charging them twice.
+
+### Anvok · macOS · In development
+
+I’m building a Swift menu bar app that records Microsoft Teams calls and transcribes them on the Mac. It saves a timestamped transcript alongside the video and separate audio tracks for the microphone and the call. Recordings stay on the device.
+
+### Zone Tactics · Global War mod
+
+I’m reworking squad AI in S.T.A.L.K.E.R. Global War. When one squad member spots an enemy, the group shares the sighting and splits up to take cover, flank or advance. I also work on OpenXRay engine fixes and the macOS launcher.
 
 ### More projects
 
