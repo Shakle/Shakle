@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/header.png">
-  <img src="./assets/header.webp" width="100%" alt="Shakle — Mobile, full-stack and AI systems">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/filament.png">
+  <img src="./assets/filament.svg" width="100%" alt="Shakle — Mobile, full-stack and AI systems">
 </picture>
 
 I’m **Dmitry**, a senior software engineer. I started in QA automation, moved into product management and have been building Flutter apps since 2018.
