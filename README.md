@@ -3,7 +3,9 @@
   <img src="./assets/microchip.svg" width="100%" alt="Shakle — Mobile, full-stack and AI systems">
 </picture>
 
-I’m **Dmitry**, a senior software engineer. I started in QA automation, moved into product management and have been building Flutter apps since 2018.
+I’m **Dmitry**, a senior software engineer focused on **mobile, full-stack development and AI systems**. I build apps for phones, watches, desktops and the web, along with the APIs and cloud services behind them.
+
+I’ve been building with Flutter since 2018. I use Swift and Kotlin for native integrations, write backend services in TypeScript and build AI agents that review code and run tests.
 
 ## Selected projects
 
