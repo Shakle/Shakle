@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/microchip.png">
-  <img src="./assets/microchip.svg" width="100%" alt="Shakle — Mobile, full-stack and AI systems">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/cube.png">
+  <img src="./assets/cube.svg" width="100%" alt="Shakle — Mobile, full-stack and AI systems">
 </picture>
 
 I’m **Dmitry**, a senior software engineer focused on **mobile, full-stack development and AI systems**. I build apps for phones, watches, desktops and the web, along with the APIs and cloud services behind them.
